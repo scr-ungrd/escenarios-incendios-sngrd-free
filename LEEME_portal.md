@@ -39,7 +39,7 @@ Cada pestaña tiene un **asistente de IA** flotante (ahora **analiza y compara c
 | Ruta | Rol |
 |---|---|
 | `index.html` | **Portal principal** (punto de entrada). |
-| `data/capacidades/capacidades_app.json` | Registros de Capacidades (pestaña Capacidades, Estrategias GRD y asistente). |
+| `data/capacidades/capacidades_app.json` | Respaldo de los registros de Capacidades (la fuente principal es la base en línea de Firestore). |
 | `estrategias.js` | Módulo nativo de la pestaña **Estrategias GRD**. |
 | `asistente_datos.js` | Motor de datos del asistente: calcula cifras de todas las pestañas. |
 | `config.js` | Configuración (URL del asistente de IA). |

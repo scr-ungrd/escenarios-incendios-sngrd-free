@@ -84,7 +84,6 @@ Todos los datos van bajo **`data/`**. El inventario está en [`data/index.json`]
 | **agregados VIIRS actualizados** | `data/viirs/` | JSON/GeoJSON | reemplace `datos_app.json`, `deptos.geojson`, `municipios.geojson` |
 | **lluvia antecedente actualizada** | `data/lluvia/` | JSON + `.bin` | reemplace `lluvia_app.json`, `indice.json`, `eventos.bin` |
 | **detecciones WFS actualizadas** | `data/wfs/` | Parquet/GeoJSON | reemplace `incendios.parquet` (+ geojson si cambian) |
-| **capacidades actualizadas** | `data/capacidades/` | JSON | regénelo con `actualizar_capacidades.py` en desarrollo y sincronice (copia `capacidades_app.json`) |
 
 **Ejemplo concreto — agregar octubre de 2026:**
 1. Genere `2026-10.json` con el pipeline y cópielo a `data/puntos_mes/2026-10.json`.
@@ -263,6 +262,7 @@ window.PORTAL_PASSWORD = "****";   // pide contraseña
 > directa. Es suficiente para una **vista previa** de datos que de todos modos serán públicos.
 > Si se necesitara acceso realmente restringido, la vía correcta sería **Cloudflare Access**
 > con un dominio propio (no GitHub Pages).
+
 
 ---
 
